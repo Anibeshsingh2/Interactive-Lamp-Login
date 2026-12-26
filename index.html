@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merry Christmas</title>
+<meta name="claude:search" content="An animated Christmas greeting card website. Falling snow, twinkling lights, illustrated festive scenes, a sparkle burst and an optional jingle. A holiday e-card or wish page.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header class="hero">
+  <div class="lights" id="lights"></div>
+  <div class="words">
+    <h1 id="title">Merry Christmas</h1>
+    <p>May your home be warm, your heart be light,<br>and your new year be full of good things.</p>
+    <button id="wish">✨ Open your wish</button><button id="music">🔔 Play jingle</button>
+  </div>
+  <svg id="scene" viewBox="0 0 800 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Decorated Christmas tree with gifts in the snow">
+    <circle cx="660" cy="90" r="42" fill="#fdf3cf"/>
+    <path d="M0 340Q180 270 390 350T800 320V440H0Z" fill="#a9bce0"/>
+    <rect x="385" y="330" width="30" height="50" fill="#5b3a26"/>
+    <g fill="#14633f"><path d="M400 180L540 345Q400 375 260 345Z"/><path d="M400 120L510 265Q400 295 290 265Z" fill="#197a4c"/><path d="M400 70L480 185Q400 210 320 185Z" fill="#1f8f59"/></g>
+    <g fill="none" stroke="#f3cf7a" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"><path d="M345 160Q410 200 462 160"/><path d="M322 235Q410 285 485 228"/><path d="M296 310Q410 370 510 305"/></g>
+    <g id="balls"></g>
+    <path id="star" d="M400 36l8 18 20 2-15 13 5 20-18-11-18 11 5-20-15-13 20-2z" fill="#ffd95e"/>
+    <path d="M0 390Q220 340 430 390T800 375V440H0Z" fill="#f6f8ff"/>
+    <g><path fill="#b3192f" d="M250 345h70v55h-70z"/><path fill="#f3cf7a" d="M280 345h10v55h-10zM285 345q-30-28-2-22zq30-28 2-22z"/>
+    <path fill="#2a5bb8" d="M470 355h85v48h-85z"/><path fill="#fff" d="M507 355h11v48h-11z"/>
+    <path fill="#7d3c98" d="M540 370h48v38h-48z"/><path fill="#f3cf7a" d="M560 370h8v38h-8z"/></g>
+    <g transform="translate(140 320)"><circle cy="45" r="38" fill="#fff"/><circle r="27" fill="#fff"/><path d="M-24-17h48l-6-6v-28h-36v28z" fill="#222"/><circle cx="-9" cy="-4" r="3"/><circle cx="9" cy="-4" r="3"/><path d="M0 3l22 5-22 4z" fill="#f08a24"/><path d="M-22 19h44v10h-44zM8 25h11v30H8z" fill="#b3192f"/></g>
+  </svg>
+</header>
+<section>
+  <h2>Moments of the Season</h2>
+  <div class="cards">
+    <figure><svg viewBox="0 0 300 220" aria-label="Snowy cottage at night"><path fill="#14294f" d="M0 0h300v220H0z"/><path fill="#8c3b2f" d="M70 110h150v80H70z"/><path fill="#fff" d="M55 118L145 50l90 68z"/><path fill="#ffd36b" class="orn" d="M90 130h32v30H90zM168 130h32v30h-32z"/><path fill="#4a281a" d="M132 140h26v50h-26z"/><path fill="#eef3ff" d="M0 185q90-20 160 0t140-5v40H0z"/><path fill="#1f8f59" d="M260 90l30 95h-60zM30 110l26 80H4z"/></svg><figcaption>A cosy home</figcaption></figure>
+    <figure><svg viewBox="0 0 300 220" aria-label="Santa's sleigh flying past the moon"><path fill="#1b1f4a" d="M0 0h300v220H0z"/><circle cx="150" cy="100" r="70" fill="#fdf0c0"/><g class="fly" fill="#2b1420"><path d="M70 110q5 35 50 30l8-30-20 8-10-30-18 4v20z"/><circle cx="92" cy="85" r="9"/><path d="M60 148h72q10 0 8-10" fill="none" stroke="#2b1420" stroke-width="4"/><path d="M128 118l45-12" stroke="#2b1420" stroke-width="2"/><path d="M170 100h38l12-20 14 3-4 10-10 2-6 20 8 22h-6l-12-18h-20l-14 18h-6l10-24z"/><path d="M222 82l-4-18m4 8l10-8" stroke="#2b1420" stroke-width="3"/></g><path fill="#0d1230" d="M0 190l40-25 30 20 50-30 60 40 50-25 70 30v20H0z"/></svg><figcaption>Magic in the sky</figcaption></figure>
+    <figure><svg viewBox="0 0 300 220" aria-label="Candles with holly"><path fill="#4d0f1e" d="M0 0h300v220H0z"/><g fill="#f7ecd4"><path d="M85 100h34v80H85zM133 70h34v110h-34zM181 115h34v65h-34z"/></g><g fill="#ffb12e"><path class="flame" d="M102 62q20 26 0 34-20-8 0-34z"/><path class="flame" d="M150 32q20 26 0 34-20-8 0-34z"/><path class="flame" d="M198 77q20 26 0 34-20-8 0-34z"/></g><path fill="#1f7a47" d="M40 190q55-45 110 0-55 30-110 0zM150 190q55-45 110 0-55 30-110 0z"/><g fill="#e3243d"><circle cx="140" cy="185" r="10"/><circle cx="160" cy="183" r="10"/><circle cx="151" cy="197" r="10"/></g></svg><figcaption>Light and hope</figcaption></figure>
+  </div>
+</section>
+<section>
+  <div class="letter" id="letter">
+    <h2 id="dear">My wish for you</h2>
+    <p id="msg">Wishing you laughter around the table, time with the people you love, and a year ahead that is kind to you. Thank you for being part of my life. Merry Christmas and a very Happy New Year!</p>
+  </div>
+</section>
+<footer>Made with ❤ for you · Christmas 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
